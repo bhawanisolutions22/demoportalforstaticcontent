@@ -3,9 +3,15 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 	<url>
 		<loc>https://ambknews.com/world.html</loc>
-		<lastmod>2026-12-01T06:08:00+05:30</lastmod>
+		<lastmod>2026-12-03T06:32:00+05:30</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>1.0</priority>
+	</url>
+	<url>
+		<loc>https://ambknews.com/en/international/saudi-arabia-qatar-sign-defence-cooperation-agreement-202612030632.html</loc>
+		<lastmod>2026-12-03T06:32:00+05:30</lastmod>
+		<changefreq>never</changefreq>
+		<priority>0.8</priority>
 	</url>
 	<url>
 		<loc>https://ambknews.com/en/international/india-reaffirms-strong-partnership-with-african-nations-202612010608.html</loc>
