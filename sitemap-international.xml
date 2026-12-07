@@ -3,9 +3,15 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 	<url>
 		<loc>https://ambknews.com/world.html</loc>
-		<lastmod>2026-12-06T07:31:00+05:30</lastmod>
+		<lastmod>2026-12-07T06:53:00+05:30</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>1.0</priority>
+	</url>
+	<url>
+		<loc>https://ambknews.com/en/international/trump-ends-us-restrictions-on-azerbaijan-expands-us-influence-202612070653.html</loc>
+		<lastmod>2026-12-07T06:53:00+05:30</lastmod>
+		<changefreq>never</changefreq>
+		<priority>0.80</priority>
 	</url>
 	<url>
 		<loc>https://ambknews.com/en/international/saudi-coalition-response-houthi-attacks-farasan-island-202612060731.html</loc>
