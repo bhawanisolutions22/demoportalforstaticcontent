@@ -3,9 +3,15 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 	<url>
 		<loc>https://ambknews.com/world.html</loc>
-		<lastmod>2026-12-15T04:32:00+05:30</lastmod>
+		<lastmod>2026-12-16T06:55:00+05:30</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>1.0</priority>
+	</url>
+	<url>
+		<loc>https://ambknews.com/en/international/ukraine-russia-exchange-1000-prisoners-of-war-202612160655.html</loc>
+		<lastmod>2026-12-16T06:55:00+05:30</lastmod>
+		<changefreq>never</changefreq>
+		<priority>0.8</priority>
 	</url>
 	<url>
 		<loc>https://ambknews.com/en/international/trump-announces-india-us-vietnam-trade-deals-at-g20-summit-202612150432.html</loc>
