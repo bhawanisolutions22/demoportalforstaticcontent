@@ -3,10 +3,17 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 	<url>
 		<loc>https://ambknews.com/world.html</loc>
-		<lastmod>2026-12-16T06:55:00+05:30</lastmod>
+		<lastmod>2026-12-18T06:40:00+05:30</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>1.0</priority>
 	</url>
+	<url>
+		<loc>https://ambknews.com/en/international/zelenskyy-eu-leaders-45-billion-ukraine-funding-202612180640.html</loc>
+		<lastmod>2026-12-18T06:40:00+05:30</lastmod>
+		<changefreq>never</changefreq>
+		<priority>0.8</priority>
+	</url>
+	
 	<url>
 		<loc>https://ambknews.com/en/international/ukraine-russia-exchange-1000-prisoners-of-war-202612160655.html</loc>
 		<lastmod>2026-12-16T06:55:00+05:30</lastmod>
