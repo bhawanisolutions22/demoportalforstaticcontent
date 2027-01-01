@@ -4,10 +4,16 @@
 
 	<url>
 		<loc>https://ambknews.com/national.html</loc>
-		<lastmod>2026-12-31T07:10:00+05:30</lastmod>
+		<lastmod>2027-01-01T06:38:00+05:30</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>1.0</priority>
 	</url>
+	<url>
+    <loc>https://ambknews.com/en/business/story/india-welcomes-new-year-2027-nationwide-celebrations-202701010638.html</loc>
+    <lastmod>2027-01-01T06:38:00+05:30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+</url>
 <url>
     <loc>https://ambknews.com/en/business/story/india-post-revenue-growth-digital-parcel-services-202612310710.html</loc>
     <lastmod>2026-12-31T07:10:00+05:30</lastmod>
