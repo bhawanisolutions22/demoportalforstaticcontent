@@ -3,10 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 	<url>
 		<loc>https://ambknews.com/world.html</loc>
-		<lastmod>2026-12-29T07:00:00+05:30</lastmod>
+		<lastmod>2027-01-02T07:06:00+05:30</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>1.0</priority>
 	</url>
+	<url>
+    <loc>https://ambknews.com/en/international/nepal-records-highest-tourist-arrivals-2026-india-top-source-market-202701020706.html</loc>
+    <lastmod>2027-01-02T07:06:00+05:30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+</url>
 <url>
     <loc>https://ambknews.com/en/international/india-condemns-terrorist-attack-chad-global-action-202612290700.html</loc>
     <lastmod>2026-12-29T07:00:00+05:30</lastmod>
